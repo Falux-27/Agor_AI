@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "482792476150",
+    "project_id": "my-world-443fc",
+    "storage_bucket": "my-world-443fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:482792476150:android:b79ce6bc1ee0e2cc59cbd7",
+        "android_client_info": {
+          "package_name": "com.example.agorai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAf6dBBIWLVMlPsbcVOwSbXJuQMSJF3H_4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
